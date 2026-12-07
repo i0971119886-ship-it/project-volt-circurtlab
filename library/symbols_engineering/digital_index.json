@@ -1,0 +1,157 @@
+[
+  {
+    "symbol_id": "IC_4PIN",
+    "category": "ic",
+    "pin_count": 4
+  },
+  {
+    "symbol_id": "IC_6PIN",
+    "category": "ic",
+    "pin_count": 6
+  },
+  {
+    "symbol_id": "IC_8PIN",
+    "category": "ic",
+    "pin_count": 8
+  },
+  {
+    "symbol_id": "IC_14PIN",
+    "category": "ic",
+    "pin_count": 14
+  },
+  {
+    "symbol_id": "IC_16PIN",
+    "category": "ic",
+    "pin_count": 16
+  },
+  {
+    "symbol_id": "IC_18PIN",
+    "category": "ic",
+    "pin_count": 18
+  },
+  {
+    "symbol_id": "IC_20PIN",
+    "category": "ic",
+    "pin_count": 20
+  },
+  {
+    "symbol_id": "IC_24PIN",
+    "category": "ic",
+    "pin_count": 24
+  },
+  {
+    "symbol_id": "IC_28PIN",
+    "category": "ic",
+    "pin_count": 28
+  },
+  {
+    "symbol_id": "IC_32PIN",
+    "category": "ic",
+    "pin_count": 32
+  },
+  {
+    "symbol_id": "IC_40PIN",
+    "category": "ic",
+    "pin_count": 40
+  },
+  {
+    "symbol_id": "IC_48PIN",
+    "category": "ic",
+    "pin_count": 48
+  },
+  {
+    "symbol_id": "IC_64PIN",
+    "category": "ic",
+    "pin_count": 64
+  },
+  {
+    "symbol_id": "LM358",
+    "category": "ic",
+    "pin_count": 8
+  },
+  {
+    "symbol_id": "LM393",
+    "category": "ic",
+    "pin_count": 8
+  },
+  {
+    "symbol_id": "74HC00",
+    "category": "ic",
+    "pin_count": 14
+  },
+  {
+    "symbol_id": "74HC04",
+    "category": "ic",
+    "pin_count": 14
+  },
+  {
+    "symbol_id": "74HC08",
+    "category": "ic",
+    "pin_count": 14
+  },
+  {
+    "symbol_id": "74HC32",
+    "category": "ic",
+    "pin_count": 14
+  },
+  {
+    "symbol_id": "AND",
+    "category": "logic",
+    "pin_count": 3
+  },
+  {
+    "symbol_id": "OR",
+    "category": "logic",
+    "pin_count": 3
+  },
+  {
+    "symbol_id": "NOT",
+    "category": "logic",
+    "pin_count": 2
+  },
+  {
+    "symbol_id": "NAND",
+    "category": "logic",
+    "pin_count": 3
+  },
+  {
+    "symbol_id": "NOR",
+    "category": "logic",
+    "pin_count": 3
+  },
+  {
+    "symbol_id": "XOR",
+    "category": "logic",
+    "pin_count": 3
+  },
+  {
+    "symbol_id": "XNOR",
+    "category": "logic",
+    "pin_count": 3
+  },
+  {
+    "symbol_id": "BUFFER",
+    "category": "logic",
+    "pin_count": 2
+  },
+  {
+    "symbol_id": "D_FLIPFLOP",
+    "category": "logic",
+    "pin_count": 4
+  },
+  {
+    "symbol_id": "JK_FLIPFLOP",
+    "category": "logic",
+    "pin_count": 5
+  },
+  {
+    "symbol_id": "SR_FLIPFLOP",
+    "category": "logic",
+    "pin_count": 5
+  },
+  {
+    "symbol_id": "T_FLIPFLOP",
+    "category": "logic",
+    "pin_count": 4
+  }
+]

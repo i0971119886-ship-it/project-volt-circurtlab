@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PROJECT VOLT Component Definition",
+  "type": "object",
+  "required": [
+    "library_id",
+    "type",
+    "name",
+    "footprint_id",
+    "symbol_id",
+    "pins",
+    "models",
+    "parameters"
+  ],
+  "properties": {
+    "library_id": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "footprint_id": {
+      "type": "string"
+    },
+    "symbol_id": {
+      "type": "string"
+    },
+    "pins": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name"],
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"}
+        }
+      }
+    },
+    "models": {
+      "type": "object",
+      "required": ["normal"],
+      "properties": {
+        "normal": {"type": "string"},
+        "burnt": {"type": "string"},
+        "broken": {"type": "string"},
+        "damaged": {"type": "string"}
+      }
+    },
+    "parameters": {
+      "type": "object"
+    },
+    "spice_model": {
+      "type": "string"
+    }
+  }
+}

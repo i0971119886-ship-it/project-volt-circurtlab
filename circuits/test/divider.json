@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "circuit_id": "PV-TEST-DIV-001",
+  "template_id": "DIV",
+  "name": "Voltage Divider Test",
+  "nodes": ["VIN", "VOUT", "0"],
+  "components": [
+    {
+      "id": "V1",
+      "type": "voltage_source",
+      "library_id": "EXTERNAL_DC_SOURCE",
+      "footprint_id": "EXTERNAL",
+      "pins": {
+        "positive": "VIN",
+        "negative": "0"
+      },
+      "parameters": {
+        "voltage_v": 12
+      }
+    },
+    {
+      "id": "R1",
+      "type": "resistor",
+      "library_id": "RES_AXIAL",
+      "footprint_id": "AXIAL_7.62",
+      "pins": {
+        "1": "VIN",
+        "2": "VOUT"
+      },
+      "parameters": {
+        "resistance_ohm": 1000
+      }
+    },
+    {
+      "id": "R2",
+      "type": "resistor",
+      "library_id": "RES_AXIAL",
+      "footprint_id": "AXIAL_7.62",
+      "pins": {
+        "1": "VOUT",
+        "2": "0"
+      },
+      "parameters": {
+        "resistance_ohm": 2000
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "test": "healthy",
+    "voltage_v": 8.0,
+    "expected_v": 8.0,
+    "passed": true
+  },
+  {
+    "test": "open",
+    "voltage_v": 2.4e-08,
+    "expected_v": 0.0,
+    "passed": true
+  },
+  {
+    "test": "short",
+    "voltage_v": 12.0,
+    "expected_v": 12.0,
+    "passed": true
+  },
+  {
+    "test": "drift",
+    "voltage_v": 4.0,
+    "expected_v": 4.0,
+    "passed": true
+  },
+  {
+    "test": "repaired",
+    "voltage_v": 8.0,
+    "expected_v": 8.0,
+    "passed": true
+  }
+]

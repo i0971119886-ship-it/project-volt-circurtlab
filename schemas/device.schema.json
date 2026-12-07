@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PROJECT VOLT Device Assembly",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "device_id",
+    "name",
+    "boards"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "device_id": {"type": "string"},
+    "name": {"type": "string"},
+    "description": {"type": "string"},
+    "enclosure_id": {"type": "string"},
+    "boards": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "instance_id",
+          "pcb_id",
+          "circuit_id",
+          "position",
+          "rotation"
+        ],
+        "properties": {
+          "instance_id": {"type": "string"},
+          "pcb_id": {"type": "string"},
+          "circuit_id": {"type": "string"},
+          "position": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {"type": "number"}
+          },
+          "rotation": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {"type": "number"}
+          }
+        }
+      }
+    },
+    "wiring": {"type": "array"},
+    "connectors": {"type": "array"},
+    "fault_ids": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "validation_id": {"type": "string"}
+  }
+}

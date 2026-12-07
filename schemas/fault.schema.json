@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PROJECT VOLT Fault Definition",
+  "type": "object",
+  "required": [
+    "fault_id",
+    "circuit_id",
+    "name",
+    "changes"
+  ],
+  "properties": {
+    "fault_id": {"type": "string"},
+    "circuit_id": {"type": "string"},
+    "name": {"type": "string"},
+    "description": {"type": "string"},
+    "changes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "target_id",
+          "target_type",
+          "fault_type"
+        ],
+        "properties": {
+          "target_id": {"type": "string"},
+          "target_type": {
+            "enum": [
+              "component",
+              "pad",
+              "trace",
+              "wire",
+              "solder",
+              "jumper",
+              "pin",
+              "connector"
+            ]
+          },
+          "fault_type": {
+            "enum": [
+              "open",
+              "short",
+              "parameter_drift",
+              "high_resistance",
+              "missing",
+              "reversed",
+              "burnt",
+              "cold_solder",
+              "intermittent"
+            ]
+          },
+          "visual_state": {
+            "enum": [
+              "normal",
+              "burnt",
+              "broken",
+              "bulged",
+              "corroded",
+              "missing",
+              "damaged"
+            ]
+          },
+          "parameter_overrides": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "symptoms": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "repair_actions": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "replace",
+          "desolder",
+          "solder",
+          "resolder",
+          "restore_jumper",
+          "restore_wire",
+          "clean_contact"
+        ]
+      }
+    }
+  }
+}

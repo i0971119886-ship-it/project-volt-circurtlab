@@ -1,0 +1,24 @@
+{
+  "circuit_id": "PV-TEST-DIV-001",
+  "status": "success",
+  "analysis": "dc_operating_point",
+  "node_voltages": {
+    "0": 0.0,
+    "VIN": 12.0,
+    "VOUT": 8.0
+  },
+  "components": {
+    "R1": {
+      "voltage_v": 4.0,
+      "current_a": 0.004,
+      "resistance_ohm": 1000,
+      "power_w": 0.016
+    },
+    "R2": {
+      "voltage_v": 8.0,
+      "current_a": 0.004,
+      "resistance_ohm": 2000,
+      "power_w": 0.032
+    }
+  }
+}

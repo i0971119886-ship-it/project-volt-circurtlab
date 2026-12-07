@@ -1,0 +1,231 @@
+{
+  "symbol_id": "IC_8PIN",
+  "category": "ic",
+  "origin": [
+    0,
+    0
+  ],
+  "pins": {
+    "1": [
+      -115,
+      -36.0
+    ],
+    "8": [
+      115,
+      -36.0
+    ],
+    "2": [
+      -115,
+      -12.0
+    ],
+    "7": [
+      115,
+      -12.0
+    ],
+    "3": [
+      -115,
+      12.0
+    ],
+    "6": [
+      115,
+      12.0
+    ],
+    "4": [
+      -115,
+      36.0
+    ],
+    "5": [
+      115,
+      36.0
+    ]
+  },
+  "highlight_bounds": [
+    -125,
+    -66.0,
+    250,
+    132.0
+  ],
+  "geometry": [
+    {
+      "type": "rect",
+      "x": "-85",
+      "y": "-56.0",
+      "width": "170",
+      "height": "112.0",
+      "fill": "white",
+      "stroke": "#111111",
+      "stroke-width": "1.6"
+    },
+    {
+      "type": "line",
+      "x1": "-115",
+      "y1": "-36.0",
+      "x2": "-85",
+      "y2": "-36.0",
+      "stroke": "#111111",
+      "stroke-width": "1.6"
+    },
+    {
+      "type": "line",
+      "x1": "85",
+      "y1": "-36.0",
+      "x2": "115",
+      "y2": "-36.0",
+      "stroke": "#111111",
+      "stroke-width": "1.6"
+    },
+    {
+      "type": "text",
+      "x": "-80",
+      "y": "-41.0",
+      "font-family": "Times New Roman, serif",
+      "font-size": "12",
+      "text-anchor": "start",
+      "fill": "#111111",
+      "stroke": "none",
+      "value": "1"
+    },
+    {
+      "type": "text",
+      "x": "80",
+      "y": "-41.0",
+      "font-family": "Times New Roman, serif",
+      "font-size": "12",
+      "text-anchor": "end",
+      "fill": "#111111",
+      "stroke": "none",
+      "value": "8"
+    },
+    {
+      "type": "line",
+      "x1": "-115",
+      "y1": "-12.0",
+      "x2": "-85",
+      "y2": "-12.0",
+      "stroke": "#111111",
+      "stroke-width": "1.6"
+    },
+    {
+      "type": "line",
+      "x1": "85",
+      "y1": "-12.0",
+      "x2": "115",
+      "y2": "-12.0",
+      "stroke": "#111111",
+      "stroke-width": "1.6"
+    },
+    {
+      "type": "text",
+      "x": "-80",
+      "y": "-17.0",
+      "font-family": "Times New Roman, serif",
+      "font-size": "12",
+      "text-anchor": "start",
+      "fill": "#111111",
+      "stroke": "none",
+      "value": "2"
+    },
+    {
+      "type": "text",
+      "x": "80",
+      "y": "-17.0",
+      "font-family": "Times New Roman, serif",
+      "font-size": "12",
+      "text-anchor": "end",
+      "fill": "#111111",
+      "stroke": "none",
+      "value": "7"
+    },
+    {
+      "type": "line",
+      "x1": "-115",
+      "y1": "12.0",
+      "x2": "-85",
+      "y2": "12.0",
+      "stroke": "#111111",
+      "stroke-width": "1.6"
+    },
+    {
+      "type": "line",
+      "x1": "85",
+      "y1": "12.0",
+      "x2": "115",
+      "y2": "12.0",
+      "stroke": "#111111",
+      "stroke-width": "1.6"
+    },
+    {
+      "type": "text",
+      "x": "-80",
+      "y": "7.0",
+      "font-family": "Times New Roman, serif",
+      "font-size": "12",
+      "text-anchor": "start",
+      "fill": "#111111",
+      "stroke": "none",
+      "value": "3"
+    },
+    {
+      "type": "text",
+      "x": "80",
+      "y": "7.0",
+      "font-family": "Times New Roman, serif",
+      "font-size": "12",
+      "text-anchor": "end",
+      "fill": "#111111",
+      "stroke": "none",
+      "value": "6"
+    },
+    {
+      "type": "line",
+      "x1": "-115",
+      "y1": "36.0",
+      "x2": "-85",
+      "y2": "36.0",
+      "stroke": "#111111",
+      "stroke-width": "1.6"
+    },
+    {
+      "type": "line",
+      "x1": "85",
+      "y1": "36.0",
+      "x2": "115",
+      "y2": "36.0",
+      "stroke": "#111111",
+      "stroke-width": "1.6"
+    },
+    {
+      "type": "text",
+      "x": "-80",
+      "y": "31.0",
+      "font-family": "Times New Roman, serif",
+      "font-size": "12",
+      "text-anchor": "start",
+      "fill": "#111111",
+      "stroke": "none",
+      "value": "4"
+    },
+    {
+      "type": "text",
+      "x": "80",
+      "y": "31.0",
+      "font-family": "Times New Roman, serif",
+      "font-size": "12",
+      "text-anchor": "end",
+      "fill": "#111111",
+      "stroke": "none",
+      "value": "5"
+    },
+    {
+      "type": "text",
+      "x": "0",
+      "y": "5",
+      "font-family": "Times New Roman, serif",
+      "font-size": "15",
+      "text-anchor": "middle",
+      "fill": "#111111",
+      "stroke": "none",
+      "value": "IC-8"
+    }
+  ]
+}

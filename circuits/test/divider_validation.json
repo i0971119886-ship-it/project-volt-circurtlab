@@ -1,0 +1,35 @@
+{
+  "validation_id": "VAL-TEST-DIV-001",
+  "circuit_id": "PV-TEST-DIV-001",
+  "checks": [
+    {
+      "check_id": "CHECK_VIN",
+      "measurement": "voltage_dc",
+      "target": "VIN",
+      "reference": "0",
+      "min": 11.9,
+      "max": 12.1,
+      "unit": "V",
+      "required": true
+    },
+    {
+      "check_id": "CHECK_VOUT",
+      "measurement": "voltage_dc",
+      "target": "VOUT",
+      "reference": "0",
+      "min": 7.95,
+      "max": 8.05,
+      "unit": "V",
+      "required": true
+    },
+    {
+      "check_id": "CHECK_CURRENT",
+      "measurement": "current_dc",
+      "target": "R1",
+      "min": 0.0039,
+      "max": 0.0041,
+      "unit": "A",
+      "required": true
+    }
+  ]
+}

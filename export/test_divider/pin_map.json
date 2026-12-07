@@ -1,0 +1,56 @@
+{
+  "V1.positive": {
+    "component_id": "V1",
+    "pin_id": "positive",
+    "net_id": "VIN",
+    "position": [
+      140.0,
+      250.0
+    ]
+  },
+  "V1.negative": {
+    "component_id": "V1",
+    "pin_id": "negative",
+    "net_id": "0",
+    "position": [
+      140.0,
+      350.0
+    ]
+  },
+  "R1.1": {
+    "component_id": "R1",
+    "pin_id": "1",
+    "net_id": "VIN",
+    "position": [
+      400.0,
+      130.0
+    ]
+  },
+  "R1.2": {
+    "component_id": "R1",
+    "pin_id": "2",
+    "net_id": "VOUT",
+    "position": [
+      400.0,
+      230.0
+    ]
+  },
+  "R2.1": {
+    "component_id": "R2",
+    "pin_id": "1",
+    "net_id": "VOUT",
+    "position": [
+      400.0,
+      340.0
+    ]
+  },
+  "R2.2": {
+    "component_id": "R2",
+    "pin_id": "2",
+    "net_id": "0",
+    "position": [
+      400.0,
+      440.0
+    ]
+  }
+}

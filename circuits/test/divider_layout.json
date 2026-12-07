@@ -1,0 +1,95 @@
+{
+  "circuit_id": "PV-TEST-DIV-001",
+  "canvas": {
+    "width": 800,
+    "height": 650
+  },
+  "symbols": [
+    {
+      "component_id": "V1",
+      "symbol_id": "DC_SOURCE",
+      "x": 140,
+      "y": 300,
+      "rotation": 90,
+      "label": "12 V",
+      "label_offset": [-65, 0]
+    },
+    {
+      "component_id": "R1",
+      "symbol_id": "RESISTOR",
+      "x": 400,
+      "y": 180,
+      "rotation": 90,
+      "label": "1 kΩ",
+      "label_offset": [55, 0]
+    },
+    {
+      "component_id": "R2",
+      "symbol_id": "RESISTOR",
+      "x": 400,
+      "y": 390,
+      "rotation": 90,
+      "label": "2 kΩ",
+      "label_offset": [55, 0]
+    }
+  ],
+  "connections": [
+    {
+      "net_id": "VIN",
+      "points": [
+        [140, 250],
+        [140, 80],
+        [400, 80],
+        [400, 130]
+      ]
+    },
+    {
+      "net_id": "VOUT",
+      "points": [
+        [400, 230],
+        [400, 285],
+        [400, 340]
+      ]
+    },
+    {
+      "net_id": "VOUT",
+      "points": [
+        [400, 285],
+        [650, 285]
+      ]
+    },
+    {
+      "net_id": "0",
+      "points": [
+        [140, 350],
+        [140, 540],
+        [400, 540],
+        [400, 440]
+      ]
+    }
+  ],
+  "junctions": [
+    {
+      "net_id": "VOUT",
+      "position": [400, 285]
+    }
+  ],
+  "grounds": [
+    {
+      "net_id": "0",
+      "position": [400, 540]
+    }
+  ],
+  "net_labels": [
+    {
+      "net_id": "VIN",
+      "position": [270, 65],
+      "text": "VIN"
+    },
+    {
+      "net_id": "VOUT",
+      "position": [650, 270],
+      "text": "VOUT"
+    }
+  ]
+}

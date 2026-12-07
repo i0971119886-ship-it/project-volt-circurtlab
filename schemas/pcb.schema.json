@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PROJECT VOLT PCB Assembly",
+  "type": "object",
+  "required": [
+    "pcb_id",
+    "circuit_id",
+    "board",
+    "components",
+    "pads",
+    "traces"
+  ],
+  "$defs": {
+    "point": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {"type": "number"}
+    }
+  },
+  "properties": {
+    "pcb_id": {"type": "string"},
+    "circuit_id": {"type": "string"},
+    "board": {
+      "type": "object",
+      "required": [
+        "width_mm",
+        "height_mm",
+        "thickness_mm",
+        "color",
+        "layers"
+      ],
+      "properties": {
+        "width_mm": {"type": "number", "exclusiveMinimum": 0},
+        "height_mm": {"type": "number", "exclusiveMinimum": 0},
+        "thickness_mm": {"type": "number", "exclusiveMinimum": 0},
+        "color": {"type": "string"},
+        "layers": {"type": "integer", "minimum": 1}
+      }
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "component_id",
+          "footprint_id",
+          "position",
+          "rotation_deg",
+          "side"
+        ],
+        "properties": {
+          "component_id": {"type": "string"},
+          "footprint_id": {"type": "string"},
+          "position": {"$ref": "#/$defs/point"},
+          "rotation_deg": {"type": "number"},
+          "side": {"enum": ["top", "bottom"]}
+        }
+      }
+    },
+    "pads": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "pad_id",
+          "component_id",
+          "pin_id",
+          "net_id",
+          "position"
+        ],
+        "properties": {
+          "pad_id": {"type": "string"},
+          "component_id": {"type": "string"},
+          "pin_id": {"type": "string"},
+          "net_id": {"type": "string"},
+          "position": {"$ref": "#/$defs/point"},
+          "shape": {"enum": ["circle", "rect", "oval"]},
+          "width_mm": {"type": "number", "exclusiveMinimum": 0},
+          "height_mm": {"type": "number", "exclusiveMinimum": 0},
+          "drill_mm": {"type": "number", "minimum": 0}
+        }
+      }
+    },
+    "traces": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "trace_id",
+          "net_id",
+          "layer",
+          "width_mm",
+          "points"
+        ],
+        "properties": {
+          "trace_id": {"type": "string"},
+          "net_id": {"type": "string"},
+          "layer": {"type": "string"},
+          "width_mm": {"type": "number", "exclusiveMinimum": 0},
+          "points": {
+            "type": "array",
+            "minItems": 2,
+            "items": {"$ref": "#/$defs/point"}
+          }
+        }
+      }
+    },
+    "vias": {"type": "array"},
+    "solder_joints": {"type": "array"},
+    "jumpers": {"type": "array"},
+    "silkscreen": {"type": "array"},
+    "mounting_holes": {"type": "array"}
+  }
+}

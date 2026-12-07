@@ -1,0 +1,16 @@
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+EOFcat >> .gitignore <<'EOF'
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

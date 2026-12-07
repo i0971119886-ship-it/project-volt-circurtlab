@@ -1,0 +1,47 @@
+{
+  "V1": {
+    "component_id": "V1",
+    "symbol_id": "DC_SOURCE",
+    "position": [
+      140,
+      300
+    ],
+    "rotation": 90,
+    "local_bounds": [
+      -62,
+      -37,
+      124,
+      74
+    ]
+  },
+  "R1": {
+    "component_id": "R1",
+    "symbol_id": "RESISTOR",
+    "position": [
+      400,
+      180
+    ],
+    "rotation": 90,
+    "local_bounds": [
+      -62,
+      -37,
+      124,
+      74
+    ]
+  },
+  "R2": {
+    "component_id": "R2",
+    "symbol_id": "RESISTOR",
+    "position": [
+      400,
+      390
+    ],
+    "rotation": 90,
+    "local_bounds": [
+      -62,
+      -37,
+      124,
+      74
+    ]
+  }
+}

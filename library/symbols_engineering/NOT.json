@@ -1,0 +1,60 @@
+{
+  "symbol_id": "NOT",
+  "category": "logic",
+  "origin": [
+    0,
+    0
+  ],
+  "pins": {
+    "A": [
+      -80,
+      0
+    ],
+    "Y": [
+      80,
+      0
+    ]
+  },
+  "highlight_bounds": [
+    -90,
+    -45,
+    180,
+    90
+  ],
+  "geometry": [
+    {
+      "type": "path",
+      "d": "M -35 -35 V 35 L 35 0 Z",
+      "stroke": "#111111",
+      "stroke-width": "1.6",
+      "fill": "none"
+    },
+    {
+      "type": "line",
+      "x1": "-80",
+      "y1": "0",
+      "x2": "-35",
+      "y2": "0",
+      "stroke": "#111111",
+      "stroke-width": "1.6"
+    },
+    {
+      "type": "circle",
+      "cx": "40",
+      "cy": "0",
+      "r": "5",
+      "fill": "none",
+      "stroke": "#111111",
+      "stroke-width": "1.4"
+    },
+    {
+      "type": "line",
+      "x1": "45",
+      "y1": "0",
+      "x2": "80",
+      "y2": "0",
+      "stroke": "#111111",
+      "stroke-width": "1.6"
+    }
+  ]
+}
